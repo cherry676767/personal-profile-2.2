@@ -120,3 +120,15 @@ Student profile details
 search profile
 <img width="372" height="254" alt="image" src="https://github.com/user-attachments/assets/1843f9fe-4031-4e33-a197-acb14e9f495a" />
 
+Update profile 
+<img width="168" height="221" alt="Screenshot 2026-12-04 165749" src="https://github.com/user-attachments/assets/dfefea71-090a-4c97-b686-5bb7fd09195e" />
+
+Delete profile 
+<img width="255" height="99" alt="Screenshot 2026-12-04 165832" src="https://github.com/user-attachments/assets/92b88f6a-d5b6-4bf7-9409-54990a08ef16" />
+
+View profile 
+<img width="282" height="283" alt="Screenshot 2026-12-04 184636" src="https://github.com/user-attachments/assets/191b6b9f-f2ba-4c35-9f8b-e5e62c158cdd" />
+
+
+
+
